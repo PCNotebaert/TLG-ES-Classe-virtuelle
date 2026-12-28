@@ -11,3 +11,6 @@
 
 ## 1.3 (28/12/2026)
 - Sur l’ordinateur de l’enseignant (clé de publication gardée, ou case cochée en administration), les documents OneDrive s’ouvrent de nouveau dans la pop-up. Pour les élèves, rien ne change.
+
+## 1.4 (28/12/2026)
+- Sur l’ordinateur de l’enseignant : documents et vidéos dans une fenêtre flottante par-dessus la classe virtuelle (lecteur seul pour les vidéos). Une fenêtre bloquée ne remplace plus la page.
