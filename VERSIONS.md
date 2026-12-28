@@ -1,5 +1,11 @@
 # Versions
 
+## 1.8 (28/12/2026)
+- Mode de réglage des leçons, « ✎ Personnaliser » : afficher, masquer, renommer, déplacer, ajouter ou supprimer les tuiles et le contenu des fenêtres, changer les liens, avec retour arrière.
+- Les réglages sont enregistrés dans contenu.json, qui est prioritaire sur les liens écrits dans index.html.
+- Administration : accès par la clé GitHub, vérifiée auprès de GitHub, à la place du mot de passe.
+- Les éléments « En attente » (AtmoChrono, A2 · Accumulateurs et piles, trois « L’essentiel ») ne sont plus dans l’Administration : ils se cochent dans la leçon, avec « ✎ Personnaliser ».
+
 ## 1.7 — 28/12/2026
 - Les images OneDrive s’ouvrent elles aussi dans la fenêtre flottante.
 
