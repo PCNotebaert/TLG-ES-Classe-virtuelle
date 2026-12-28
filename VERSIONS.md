@@ -1,5 +1,8 @@
 # Versions
 
+## 1.7 — 28/12/2026
+- Les images OneDrive s’ouvrent elles aussi dans la fenêtre flottante.
+
 ## 1.2 — 28/12/2026
 - Liens : les documents OneDrive s’ouvrent dans une petite fenêtre (nouvel onglet sur téléphone), car SharePoint refuse l’affichage dans une autre page ; les vidéos et simulations restent dans la pop-up, sur ordinateur comme sur téléphone.
 
